@@ -35,7 +35,7 @@ except Exception as e:
 TERMOS = ["professor engenharia civil", "docente engenharia", "professor construção civil",
           "professor gestão de projetos", "professor universitário engenharia"]
 FORA = re.compile(r"medicina|enfermagem|odonto|fisioterap|direito|psicolog|nutri|educação física|"
-                  r"veterin|ensino fundamental|ensino médio|EF1|EF2|infantil|idiomas|inglês|escola|col[ée]gio|"
+                  r"veterin|fonoaudiolog|ensino fundamental|ensino médio|EF1|EF2|infantil|idiomas|inglês|escola|col[ée]gio|"
                   r"Fundação Bradesco|ginecolog|contabilidade|ciberseguran|security|sistemas de informação|computação", re.I)
 vistos = set()
 print("## LinkedIn (docência, última semana)")
@@ -64,3 +64,22 @@ for termo in TERMOS:
             continue
         print(f"NOVO {titulo} | {campo('base-search-card__subtitle')} | {campo('job-search-card__location')} | "
               f"https://www.linkedin.com/jobs/view/{jid.group(1)}")
+
+# 3) Vagas.com: a São Judas (Ânima) publicou "Engenheiro Docente" aqui em 08/12/2025 (ciclo 2026.1).
+print("## Vagas.com (docência em engenharia)")
+for slug in ["vagas-de-engenheiro-docente", "vagas-de-docente-engenharia", "vagas-de-professor-engenharia",
+             "vagas-de-professor-engenharia-civil"]:
+    time.sleep(2)
+    try:
+        t = get(f"https://www.vagas.com.br/{slug}")
+    except Exception as e:
+        print(f"!! Vagas.com {slug}: {e}")
+        continue
+    for caminho in sorted(set(re.findall(r'/vagas/v\d+/[a-z0-9-]+', t))):
+        url = "https://www.vagas.com.br" + caminho
+        nome = caminho.split("/")[-1].replace("-", " ")
+        if (url in VISTAS or url in vistos or not re.search(r"docente|professor|instrutor|coordenador de curso", nome)
+                or re.search(r"estagi|tecnico|jovem|aprendiz|ensino fundamental|infantil|tecnologia da informacao", nome)):
+            continue
+        vistos.add(url)
+        print(f"NOVO {nome} | {url}")
