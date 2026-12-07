@@ -83,3 +83,37 @@ for slug in ["vagas-de-engenheiro-docente", "vagas-de-docente-engenharia", "vaga
             continue
         vistos.add(url)
         print(f"NOVO {nome} | {url}")
+
+# 4) Centro Paula Souza (Etec/Fatec): portal central de seleções. CPD = concurso docente (efetivo, o que o perfil quer);
+#    PSS/PSSAD = processo seletivo simplificado (prazo determinado, até 1 ano + 1): só informativo, pela regra "nunca substituto".
+#    As seleções abrem em dezembro e fecham na 1ª quinzena de janeiro.
+import unicodedata
+CPS = "https://urhsistemas.cps.sp.gov.br/dgsdad/SelecaoPublica/"
+LISTAS = {"ETEC/CPD/Abertos.aspx": "CPD efetivo Etec", "FATEC/CPD/Abertos.aspx": "CPD efetivo Fatec",
+          "ETEC/PSS/Abertos.aspx": "PSS temporário Etec", "FATEC/PSS/inscricoesabertas.aspx": "PSS temporário Fatec",
+          "PSSAD/Abertos.aspx": "PSS temporário (adm.)"}
+AREA = re.compile(r"constru|edifica|engenharia civil|seguranca do trabalho|desenho tecnico|orcament|estrutur|materiais de constru|"
+                  r"topograf|concreto|obra|predia|mecanica dos solos|incendio|gestao de projetos", re.I)
+
+
+def sem_acento(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
+
+
+print("## Centro Paula Souza (Etec/Fatec)")
+for pagina, tipo in LISTAS.items():
+    try:
+        t = get(CPS + pagina)
+    except Exception as e:
+        print(f"!! CPS {pagina}: {e}")
+        continue
+    for linha in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+        c = [" ".join(html.unescape(re.sub("<[^>]+>", " ", x)).split()) for x in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", linha, re.S)]
+        if len(c) < 9 or c[2].startswith("CÓD"):
+            continue
+        area = " ".join(c[8:])
+        chave = f"CPS {c[5]}"
+        # Filtra pelo nome da disciplina (c[8]); a coluna de áreas da Fatec traz "Infraestrutura e Gestão de TIC" e gera ruído.
+        if not (AREA.search(sem_acento(c[8])) or "engenharia civil e construcao" in sem_acento(area)) or chave in VISTAS:
+            continue
+        print(f"NOVO [{tipo}] {c[4]} | {c[3][:50]} | edital {c[5]} | {c[6]} a {c[7]} | {area[:120]} | {chave}")
