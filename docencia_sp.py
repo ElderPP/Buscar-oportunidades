@@ -117,3 +117,18 @@ for pagina, tipo in LISTAS.items():
         if not (AREA.search(sem_acento(c[8])) or "engenharia civil e construcao" in sem_acento(area)) or chave in VISTAS:
             continue
         print(f"NOVO [{tipo}] {c[4]} | {c[3][:50]} | edital {c[5]} | {c[6]} a {c[7]} | {area[:120]} | {chave}")
+
+# 5) PEBSP (portal de educação, RSS): seleções de tutor/professor EaD (UAB, IFs) e concursos docentes de qualquer área.
+#    Muitas tutorias UAB aceitam qualquer graduação; não filtre por "engenharia civil" aqui.
+#    Incluído em 13/12/2026 depois de o radar perder a tutoria EaD do IF Baiano (Edital 236/2026).
+print("## PEBSP (tutoria EaD e seleções docentes)")
+try:
+    x = get("https://www.pebsp.com/feed/")
+    for item in re.findall(r"<item>(.*?)</item>", x, re.S):
+        tit = html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(r"<title>(.*?)</title>", item, re.S) or [0, ""])[1])).strip()
+        link = (re.search(r"<link>(.*?)</link>", item, re.S) or [0, ""])[1].strip()
+        if link in VISTAS or not re.search(r"tutor|professor formador|conteudista|sele[çc][ãa]o de professor|concurso.*professor|professor.*concurso|docente", tit, re.I):
+            continue
+        print(f"NOVO {tit} | {link}")
+except Exception as e:
+    print("!! PEBSP:", e)

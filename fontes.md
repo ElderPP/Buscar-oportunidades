@@ -8,6 +8,8 @@ Oficiais:
 - Diário Oficial da União — https://www.in.gov.br (editais federais saem aqui primeiro)
 - Portal do MEC e páginas "Concursos" de cada IF e universidade federal — os editais docentes muitas vezes só saem lá
 - Centro Paula Souza — https://www.cps.sp.gov.br (concursos ETEC/FATEC)
+- **Universidades municipais da Grande SP (concurso docente, toda execução):** USCS (São Caetano; banca Instituto Mais, https://www.imais.org.br), Centro Universitário Fundação Santo André, e outras autarquias municipais. Busque "<instituição> concurso professor edital" e também a página de concursos do Instituto Mais. Os editais nomeiam as áreas por eixo ("Engenharia – Materiais, Segurança…", "Produção…", "Fundamentos Físicos"): **não busque só "engenharia civil"**. (USCS Edital 03/2026 foi perdido por isso em 12/2026.)
+- **Tutoria e professor EaD (UAB, IFs):** muitas seleções aceitam **qualquer graduação**; não restrinja a busca a engenharia. O `docencia_sp.py` lê o feed do PEBSP (https://www.pebsp.com/feed/). (IF Baiano Edital 236/2026 foi perdido por isso.)
 - UNIVESP — processos seletivos (Supervisor Pedagógico e outros) em https://univesp.br e no Cebraspe (https://www.cebraspe.org.br/concursos/ — procure UNIVESP_26_PSS / UNIVESP_27_PSS); publicação no DOE-SP
 - Diários oficiais estaduais e municipais
 - Bancas: Cebraspe, FGV, FCC, Vunesp, Cesgranrio, IBFC, IDECAN, Instituto AOCP
