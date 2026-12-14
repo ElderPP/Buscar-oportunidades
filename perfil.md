@@ -7,12 +7,12 @@ Engenheiro civil. São Paulo/SP. Lattes 7589475616623041 · ORCID 0000-0001-9650
 - **Militar temporário da Marinha do Brasil**, engenheiro civil no Centro Tecnológico da Marinha em São Paulo, desde 2021.
 - **É PCD (pessoa com deficiência).** Elegível para vagas/cotas reservadas a PCD em concurso, processo seletivo e licitação — concorrência nessas cotas costuma ser bem menor, então trate isso como diferencial real, não como detalhe. **Não se autodeclara negro** — vaga exclusiva/restrita a pessoas negras não é elegível, mas **deve ser reportada** com aviso explícito de inelegibilidade (ele quer ver).
 - **Data de saída da ativa: pode sair a qualquer momento.** Não há data fixa nem aviso-prévio travando prazo — a saída é decisão vinculada à oportunidade concreta, não a um calendário. Consequência para o radar: em toda oportunidade das trilhas 3 e 5, a linha "Compatível com sua saída?" deve vir como **sim** por padrão (a menos que o prazo do próprio edital seja tecnicamente inviável de cumprir, ex.: fecha amanhã e exige documento que leva semanas).
-- **Doutor em Engenharia Civil pela UFSCar** (Construção Civil, gamificação; orientadora Sheyla Mara Baptista Serra). **Tese defendida (informado em 14/12/2026); diploma/certificado ainda não emitido.** Para editais que pedem cópia do diploma de doutor na inscrição, avise que ele precisa da declaração de conclusão/ata de defesa do PPGECiv e confira se o edital aceita esse documento.
-- Professor na Universidade Estácio de Sá (2026).
+- **Doutor em Engenharia Civil pela UFSCar** (Construção Civil, gamificação; orientadora Sheyla Mara Baptista Serra). **Tese defendida e aprovada em 30/10/2026; diploma ainda não emitido (ele tem a ata de defesa).** Para editais que pedem cópia do diploma de doutor na inscrição, avise que ele precisa da declaração de conclusão/ata de defesa do PPGECiv e confira se o edital aceita esse documento.
+- Professor na Universidade Estácio de Sá (2026); lecionou Cálculo em 2026.1.
 
 ## Formação
 
-- Doutorado — UFSCar, Construção Civil (defendido em 2026; diploma em emissão)
+- Doutorado — UFSCar, Construção Civil (defendido em 30/10/2026; diploma em emissão; tem ata de defesa)
 - Especialização em Processos didático-pedagógicos para EaD — UNIVESP, 960h (2023-2026), bolsista
 - MBA em Gestão de Projetos — USP/Esalq (2019-2021)
 - Mestrado em Engenharia Civil (Estruturas) — UFV (2015-2017), bolsista CAPES
@@ -32,7 +32,7 @@ Engenheiro civil. São Paulo/SP. Lattes 7589475616623041 · ORCID 0000-0001-9650
 ## Experiência profissional
 
 - Marinha do Brasil, engenheiro civil (2021-atual): especificação de compra e serviço, DFD, estudo técnico preliminar, termo de referência, cronograma físico-financeiro, mapa de risco, planilha orçamentária, gerenciamento de contrato
-- Estácio de Sá, professor (2026)
+- Estácio de Sá, professor (2026) — lecionou **Cálculo** em 2026.1 (conta para vagas de disciplinas básicas de engenharia: Cálculo, Álgebra Linear, Geometria Analítica)
 - UNIVESP, facilitador/tutor (2023-2025): Algoritmos e Programação I e II; orientador de Projeto Integrador em Computação e Negócios/Produção
 - Sebrae Bahia, consultor de negócios (2018-2019): diagnóstico de gestão, radar da inovação, matriz SWOT
 - AMI, gerente de obras (2014-2015): levantamento de materiais, orçamento, compra
