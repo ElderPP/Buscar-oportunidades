@@ -7,12 +7,12 @@ Engenheiro civil. São Paulo/SP. Lattes 7589475616623041 · ORCID 0000-0001-9650
 - **Militar temporário da Marinha do Brasil**, engenheiro civil no Centro Tecnológico da Marinha em São Paulo, desde 2021.
 - **É PCD (pessoa com deficiência).** Elegível para vagas/cotas reservadas a PCD em concurso, processo seletivo e licitação — concorrência nessas cotas costuma ser bem menor, então trate isso como diferencial real, não como detalhe. **Não se autodeclara negro** — vaga exclusiva/restrita a pessoas negras não é elegível, mas **deve ser reportada** com aviso explícito de inelegibilidade (ele quer ver).
 - **Data de saída da ativa: pode sair a qualquer momento.** Não há data fixa nem aviso-prévio travando prazo — a saída é decisão vinculada à oportunidade concreta, não a um calendário. Consequência para o radar: em toda oportunidade das trilhas 3 e 5, a linha "Compatível com sua saída?" deve vir como **sim** por padrão (a menos que o prazo do próprio edital seja tecnicamente inviável de cumprir, ex.: fecha amanhã e exige documento que leva semanas).
-- Doutorando em Engenharia Civil na UFSCar (Construção Civil, gamificação; orientadora Sheyla Mara Baptista Serra). **Defesa prevista para os próximos meses.**
+- **Doutor em Engenharia Civil pela UFSCar** (Construção Civil, gamificação; orientadora Sheyla Mara Baptista Serra). **Tese defendida (informado em 14/12/2026); diploma/certificado ainda não emitido.** Para editais que pedem cópia do diploma de doutor na inscrição, avise que ele precisa da declaração de conclusão/ata de defesa do PPGECiv e confira se o edital aceita esse documento.
 - Professor na Universidade Estácio de Sá (2026).
 
 ## Formação
 
-- Doutorado em andamento — UFSCar, Construção Civil (defesa iminente)
+- Doutorado — UFSCar, Construção Civil (defendido em 2026; diploma em emissão)
 - Especialização em Processos didático-pedagógicos para EaD — UNIVESP, 960h (2023-2026), bolsista
 - MBA em Gestão de Projetos — USP/Esalq (2019-2021)
 - Mestrado em Engenharia Civil (Estruturas) — UFV (2015-2017), bolsista CAPES
@@ -71,7 +71,7 @@ Onde a seleção premia título e produção, ele sobe. Onde premia só prova ob
 ativo: sim
 
 - **Docente: efetivo ou professor visitante.** Nunca reporte professor substituto nem outro contrato temporário que não seja "visitante".
-  - **Professor visitante** (federais, estaduais — inclusive REDA na Bahia, CLT/temporário em SP): reporte em qualquer estado, em Engenharia Civil e áreas afins (estruturas, construção civil, gestão da construção, materiais de construção, segurança contra incêndio, orçamento). Quase sempre exige **doutorado concluído** (ele ainda não defendeu) e às vezes produção recente com JCR — diga explicitamente se exige e se ele atende hoje. Se a única falta for o doutorado e a defesa puder ocorrer antes da inscrição, nota 2 com o aviso; senão, descarte.
+  - **Professor visitante** (federais, estaduais — inclusive REDA na Bahia, CLT/temporário em SP): reporte em qualquer estado, em Engenharia Civil e áreas afins (estruturas, construção civil, gestão da construção, materiais de construção, segurança contra incêndio, orçamento). Quase sempre exige **doutorado concluído** — **ele já defendeu** (diploma em emissão); às vezes pede produção recente com JCR. Diga se o edital aceita ata/declaração de conclusão no lugar do diploma.
 - Magistério Superior em universidades federais e estaduais — Engenharia Civil, Construção Civil, Gestão da Construção, Estruturas, Segurança contra Incêndio
 - EBTT em Institutos Federais, CEFETs e colégios técnicos — Edificações, Construção Civil, Desenho Técnico
 - Centro Paula Souza (ETEC/FATEC) — professor efetivo
@@ -97,7 +97,7 @@ ativo: sim
   - Sesi-SP não é prioridade: professor da educação básica e da Faculdade Sesi de Educação exigem licenciatura, que ele não tem. Fica na varredura normal do Sistema S.
 - **ALI (Agentes Locais de Inovação, Sebrae)** — perdeu o prazo do ALI 02/2026 do Sebrae-RJ (encerrou 07/10/2026). Vigie processos seletivos do ALI em **todos os estados** (Sebrae estaduais, FAPs/fundações parceiras e bancas) e reporte as **duas funções**:
   - **Agente Local de Inovação** — graduação + experiência curta (em geral ~6 meses).
-  - **Orientador** — exige mestrado ou doutorado + ~1 ano de experiência. **Ele atende** (mestrado UFV, doutorado em curso). Bolsa mais alta (no RJ 02/2026 era R$ 6.500). Dê prioridade a esta.
+  - **Orientador** — exige mestrado ou doutorado + ~1 ano de experiência. **Ele atende** (mestrado UFV, doutorado UFSCar defendido). Bolsa mais alta (no RJ 02/2026 era R$ 6.500). Dê prioridade a esta.
   - Prazos de inscrição desses processos são curtos: coloque cada data em ⚠️ PRAZOS.
 - Atenção: nesses processos a eliminação vem quase sempre na comprovação documental. Sempre liste o documento exato exigido.
 
